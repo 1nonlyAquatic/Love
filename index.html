@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="line-container">
+            <svg viewBox="0 0 200 200" class="heart-svg">
+                <path class="heart-line" d="M100 180 C 20 120, -20 50, 30 20 C 60 0, 90 20, 100 50 C 110 20, 140 0, 170 20 C 220 50, 180 120, 100 180 Z" />
+            </svg>
+        </div>
+        <h1 class="glow-text">My Love</h1>
+        <p class="subtitle">In a universe of temporary moments, you are my one permanent forever.</p>
+
+        <div id="secret-message" class="hidden"></div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="container">
+        <div id="polaroid" class="hidden-polaroid">
+            <div class="photo-placeholder">
+                <img src="love.jpeg" style="width: 100%; height: 180px; object-fit: cover; display: block;">
+</div>
+            <div class="caption">Forever ❤️</div>
+        </div>
+
+        <div id="love-timer" class="hidden">
+            <p>We've been writing our story for:</p>
+            <div class="time-blocks">
+                <span id="days">00</span>d : 
+                <span id="hours">00</span>h : 
+                <span id="minutes">00</span>m : 
+                <span id="seconds">00</span>s
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/16/audio_db497cba44.mp3?filename=romantic-piano-110207.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
